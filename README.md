@@ -1,5 +1,6 @@
 # ims-kamailio-project
-Coeur IMS natif Kamailio ( Laboratoire ESMT Dakar)
+Coeur IMS natif Kamailio ( Laboratoire ESMT Dakar) de Mohamed Danfakha
+
 ## Captures
 
 ### 1. Compilation de Kamailio 6.1
@@ -56,5 +57,4 @@ Coeur IMS natif Kamailio ( Laboratoire ESMT Dakar)
 <img width="1855" height="317" alt="Capture d&#39;écran 2026-11-28 140030" src="https://github.com/user-attachments/assets/44906bb4-ef5e-463b-86a5-1856b4a802dd" />
 
 
-### 9. Correction des iFC
-![iFC avant et après](captures/screenshots/25-ifc.png)
+
