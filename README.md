@@ -7,42 +7,54 @@ Coeur IMS natif Kamailio ( Laboratoire ESMT Dakar)
 
 
 ### 2. DNS bind9
-![Vérification de la zone](captures/screenshots/02-dns-checkzone.png)
-![Résolution des CSCF](captures/screenshots/03-dns-dig.png)
+<img width="795" height="96" alt="image" src="https://github.com/user-attachments/assets/cc2fcb82-9c6f-452b-82a2-cf4a1b9fa946" />
+<img width="816" height="132" alt="Capture d&#39;écran 2026-11-28 115318" src="https://github.com/user-attachments/assets/30fc5a7c-9972-49bb-8f0d-2c211e6719c4" />
+
+
 
 ### 3. Bases MariaDB
 ![Bases et S-CSCF déclaré](captures/screenshots/04-mariadb.png)
 
 ### 4. PyHSS
-![Configuration](captures/screenshots/05-pyhss-config.png)
-![Ports Diameter et API](captures/screenshots/06-pyhss-ports.png)
-![API Swagger](captures/screenshots/07-pyhss-swagger.png)
+<img width="825" height="165" alt="Capture d&#39;écran 2026-11-28 121042" src="https://github.com/user-attachments/assets/31363364-ca0a-4146-a17f-1fdb74a32417" />
+
+<img width="807" height="140" alt="Capture d&#39;écran 2026-11-28 121915" src="https://github.com/user-attachments/assets/4bb405c3-b3ee-4f3f-b40b-e02a2e5fffd7" />
+
+<img width="890" height="817" alt="Capture d&#39;écran 2026-11-28 122032" src="https://github.com/user-attachments/assets/d9ff24af-2024-47e5-b1af-9b70e910d2c4" />
+
+
 
 ### 5. Configuration des CSCF
-![IP et désactivation Rx/IPsec](captures/screenshots/08-cscf-ip-rx-ipsec.png)
-![Paramètres clés](captures/screenshots/09-cscf-parametres.png)
-![Test de syntaxe](captures/screenshots/10-cscf-syntaxe.png)
+
+<img width="803" height="132" alt="Capture d&#39;écran 2026-11-28 122425" src="https://github.com/user-attachments/assets/819e6891-9ba9-429a-aee9-d870db71965f" />
+
+<img width="813" height="311" alt="Capture d&#39;écran 2026-11-28 123634" src="https://github.com/user-attachments/assets/95b985c3-f9d7-4de7-af16-c42e0594e61e" />
+
 
 ### 6. Démarrage
-![RTPEngine](captures/screenshots/11-rtpengine.png)
-![Sessions Diameter](captures/screenshots/12-diameter-estab.png)
-![Services systemd](captures/screenshots/13-systemd.png)
-![Ports en écoute](captures/screenshots/14-ports-ecoute.png)
+
+<img width="892" height="755" alt="Capture d&#39;écran 2026-11-28 133258" src="https://github.com/user-attachments/assets/a94f8cc9-1918-4fad-8254-4b355b8462c4" />
+
+
+
+<img width="865" height="127" alt="Capture d&#39;écran 2026-11-28 132958" src="https://github.com/user-attachments/assets/32b000b5-1f67-4e97-8e0e-b25ea109a0d2" />
+
+
 
 ### 7. Test d'enregistrement (SIPp)
-![Provisionnement des abonnés](captures/screenshots/15-provisionnement.png)
-![Résultat SIPp](captures/screenshots/16-sipp.png)
-![Défi 401 AKA](captures/screenshots/17-defi-401.png)
-![Séquence REGISTER / UAR / MAR / 401](captures/screenshots/18-tshark-sequence.png)
-![Détail de l'UAA](captures/screenshots/18b-uaa.png)
-![Diagramme sngrep](captures/screenshots/19-sngrep.png)
-![Détail du MAA](captures/screenshots/20-maa.png)
+<img width="902" height="615" alt="Capture d&#39;écran 2026-11-28 133638" src="https://github.com/user-attachments/assets/1513b28d-1345-4fd6-8411-2e0e3bd62fe6" />
+
+<img width="882" height="212" alt="Capture d&#39;écran 2026-11-28 133713" src="https://github.com/user-attachments/assets/237710a1-7ecc-480b-a6f4-d3706906b06f" />
+
+<img width="1852" height="273" alt="Capture d&#39;écran 2026-11-28 133914" src="https://github.com/user-attachments/assets/3ed3a5ae-b922-4758-838b-04763c5ffcc8" />
+
+
+
 
 ### 8. Enregistrement 200 OK et appel (ims_call.py)
-![Sortie du client IMS-AKA](captures/screenshots/21-ims-call.png)
-![SAR/SAA](captures/screenshots/22-sar-saa.png)
-![Appel dans sngrep](captures/screenshots/23-appel-sngrep.png)
-![Abonnés enregistrés](captures/screenshots/24-impu.png)
+
+<img width="1855" height="317" alt="Capture d&#39;écran 2026-11-28 140030" src="https://github.com/user-attachments/assets/44906bb4-ef5e-463b-86a5-1856b4a802dd" />
+
 
 ### 9. Correction des iFC
 ![iFC avant et après](captures/screenshots/25-ifc.png)
